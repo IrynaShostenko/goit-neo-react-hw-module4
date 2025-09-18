@@ -1,11 +1,7 @@
 import styles from './ErrorMessage.module.css';
 
-const ErrorMessage = () => {
-  return (
-    <div className={styles.container}>
-      {/* ErrorMessage content */}
-    </div>
-  );
-};
+function ErrorMessage({ message }) {
+  return <p className={styles.text} >{message}</p>;
+}
 
 export default ErrorMessage;

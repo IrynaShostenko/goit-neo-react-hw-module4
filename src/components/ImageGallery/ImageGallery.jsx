@@ -1,11 +1,16 @@
-import styles from './ImageGallery.module.css';
+import styles from "./ImageGallery.module.css";
+import ImageCard from "../ImageCard/ImageCard";
 
-const ImageGallery = () => {
+function ImageGallery({ images, onImageClick }) {
   return (
-    <div className={styles.container}>
-      {/* ImageGallery content */}
-    </div>
+    <ul className={styles.gallery}>
+      {images.map((img) => (
+        <li key={img.id}>
+          <ImageCard image={img} onClick={() => onImageClick(img)} />
+        </li>
+      ))}
+    </ul>
   );
-};
+}
 
 export default ImageGallery;

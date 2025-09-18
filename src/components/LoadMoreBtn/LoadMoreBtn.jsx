@@ -1,11 +1,7 @@
-import styles from './LoadMoreBtn.module.css';
+import styles from "./LoadMoreBtn.module.css";
 
-const LoadMoreBtn = () => {
-  return (
-    <div className={styles.container}>
-      {/* LoadMoreBtn content */}
-    </div>
-  );
-};
+function LoadMoreBtn({ onClick }) {
+  return <button className={styles.btn} onClick={onClick}>Load more</button>;
+}
 
 export default LoadMoreBtn;
